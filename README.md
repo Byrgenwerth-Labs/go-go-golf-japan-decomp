@@ -86,6 +86,21 @@ build/bin/rules                      check src/ against the source rules
 
 </details>
 <details>
+<summary><b>What is missing</b></summary>
+
+The map and the figures count the code that this project decompiles: 643,996 of the 1,319,428 bytes of code in the executable (49%). The rest isn't here:
+
+| What | Functions | Bytes | |
+|---|---|---|---|
+| Libraries that come with the tools: Sony's, the C library, GCC's | 622 | 139,888 | part of every PS2 game |
+| RenderWare, with the libpng and zlib in it | 1697 | 451,488 | Criterion's library |
+| Programs for the vector units |  | 76,848 | **not decompiled**; not C |
+| Without a name: the space between functions, and small pieces of the libraries |  | 7,208 |  |
+
+[`config/left_out.csv`](config/left_out.csv) names every function of it.
+
+</details>
+<details>
 <summary><b>Compiler</b></summary>
 
 | | |
