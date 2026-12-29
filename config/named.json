@@ -1,15 +1,56 @@
 [
   {
     "files": [
+      "named/sony/libc/strncat.c",
+      "named/sony/libdev/devgif.c",
+      "named/sony/libdma/dmatag.c",
+      "named/sony/libdma/libdma.c",
+      "named/sony/libgraph/ExecStoreImage/graphdev.c",
+      "named/sony/libgraph/SetDefDBuff/graphdev.c",
+      "named/sony/libgraph/SyncV/graphdev.c",
+      "named/sony/libgraph/SyncVCallback/graphdev.c",
+      "named/sony/libgraph/dbuffdc.c",
+      "named/sony/libgraph/graph.c",
+      "named/sony/libgraph/graphdev.c",
+      "named/sony/libgraph/zbufaddr/graphdev.c",
+      "named/sony/libkernl/crt0.c",
+      "named/sony/libmc/libmc.c",
+      "named/sony/libmpeg/demux.c",
+      "named/sony/libmpeg/mpeg.c",
+      "named/sony/libpad/libpad.c",
+      "named/sony/libsdr/libsdr.c",
+      "named/sony/libvu0/libvu0.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G8",
+    "include": [
+      "named/sony/include/10"
+    ]
+  },
+  {
+    "files": [
+      "named/sony/libcdvd/cdncmd.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/sony/include/10"
+    ]
+  },
+  {
+    "files": [
       "named/sony/libipu/libipu.c",
       "named/sony/libkernl/deci2.c",
       "named/sony/libkernl/glue.c",
       "named/sony/libkernl/iopreset.c",
-      "named/sony/libkernl/kprintf.c",
       "named/sony/libkernl/sifrpc.c",
       "named/sony/libkernl/thread.c",
       "named/sony/libkernl/tty.c",
-      "named/sony/libmc/libmc.c"
+      "named/sony/libmc/libmc_2.c"
     ],
     "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
     "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
