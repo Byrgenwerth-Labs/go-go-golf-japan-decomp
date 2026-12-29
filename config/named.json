@@ -1,0 +1,199 @@
+[
+  {
+    "files": [
+      "named/sony/libipu/libipu.c",
+      "named/sony/libkernl/deci2.c",
+      "named/sony/libkernl/glue.c",
+      "named/sony/libkernl/iopreset.c",
+      "named/sony/libkernl/kprintf.c",
+      "named/sony/libkernl/sifrpc.c",
+      "named/sony/libkernl/thread.c",
+      "named/sony/libkernl/tty.c",
+      "named/sony/libmc/libmc.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G8",
+    "include": [
+      "named/sony/include/11"
+    ]
+  },
+  {
+    "files": [
+      "named/sony/libkernl/filestub.c",
+      "named/sony/libkernl/iopheap.c",
+      "named/sony/libkernl/loadfile.c",
+      "named/sony/libkernl/sifcmd.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/sony/include/11"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/ctype/toupper.c",
+      "named/newlib/libc/locale/locale.c",
+      "named/newlib/libc/reent/closer.c",
+      "named/newlib/libc/reent/fstatr.c",
+      "named/newlib/libc/reent/lseekr.c",
+      "named/newlib/libc/reent/openr.c",
+      "named/newlib/libc/reent/readr.c",
+      "named/newlib/libc/reent/sbrkr.c",
+      "named/newlib/libc/reent/writer.c",
+      "named/newlib/libc/stdio/fclose.c",
+      "named/newlib/libc/stdio/fflush.c",
+      "named/newlib/libc/stdio/fgets.c",
+      "named/newlib/libc/stdio/findfp.c",
+      "named/newlib/libc/stdio/flags.c",
+      "named/newlib/libc/stdio/fopen.c",
+      "named/newlib/libc/stdio/fputs.c",
+      "named/newlib/libc/stdio/fread.c",
+      "named/newlib/libc/stdio/fseek.c",
+      "named/newlib/libc/stdio/fvwrite.c",
+      "named/newlib/libc/stdio/fwalk.c",
+      "named/newlib/libc/stdio/fwrite.c",
+      "named/newlib/libc/stdio/makebuf.c",
+      "named/newlib/libc/stdio/printf.c",
+      "named/newlib/libc/stdio/refill.c",
+      "named/newlib/libc/stdio/sprintf.c",
+      "named/newlib/libc/stdio/sscanf.c",
+      "named/newlib/libc/stdio/stdio.c",
+      "named/newlib/libc/stdio/ungetc.c",
+      "named/newlib/libc/stdio/vfprintf.c",
+      "named/newlib/libc/stdio/vfscanf.c",
+      "named/newlib/libc/stdio/vsprintf.c",
+      "named/newlib/libc/stdio/wsetup.c",
+      "named/newlib/libc/stdlib/atof.c",
+      "named/newlib/libc/stdlib/dtoa.c",
+      "named/newlib/libc/stdlib/exit.c",
+      "named/newlib/libc/stdlib/mbtowc_r.c",
+      "named/newlib/libc/stdlib/mlock.c",
+      "named/newlib/libc/stdlib/mprec.c",
+      "named/newlib/libc/stdlib/qsort.c",
+      "named/newlib/libc/stdlib/strtod.c",
+      "named/newlib/libc/stdlib/strtol.c",
+      "named/newlib/libc/stdlib/strtoul.c",
+      "named/newlib/libc/string/bzero.c",
+      "named/newlib/libc/string/strstr.c",
+      "named/newlib/libc/string/strtok.c",
+      "named/newlib/libc/string/strtok_r.c",
+      "named/newlib/libc/time/asctime.c",
+      "named/newlib/libc/time/asctime_r.c",
+      "named/newlib/libc/time/ctime.c",
+      "named/newlib/libc/time/lcltime.c",
+      "named/newlib/libc/time/lcltime_r.c",
+      "named/newlib/libm/math/e_pow.c",
+      "named/newlib/libm/math/e_rem_pio2.c",
+      "named/newlib/libm/math/e_sqrt.c",
+      "named/newlib/libm/math/ef_pow.c",
+      "named/newlib/libm/math/ef_rem_pio2.c",
+      "named/newlib/libm/math/ef_sqrt.c",
+      "named/newlib/libm/math/k_rem_pio2.c",
+      "named/newlib/libm/math/kf_cos.c",
+      "named/newlib/libm/math/kf_rem_pio2.c",
+      "named/newlib/libm/math/kf_sin.c",
+      "named/newlib/libm/math/kf_tan.c",
+      "named/newlib/libm/math/s_isinf.c",
+      "named/newlib/libm/math/w_pow.c",
+      "named/newlib/libm/math/w_sqrt.c",
+      "named/newlib/libm/math/wf_pow.c",
+      "named/newlib/libm/math/wf_sqrt.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/stdlib/callocr.c",
+      "named/newlib/libc/stdlib/freer.c",
+      "named/newlib/libc/stdlib/reallocr.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES -DINTERNAL_NEWLIB -DSIZE_T_SMALLER_THAN_LONG -DMALLOC_ALIGNMENT=16",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/stdlib/mallocr.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES -DINTERNAL_NEWLIB -DDEFINE_MALLOC -DSIZE_T_SMALLER_THAN_LONG -DMALLOC_ALIGNMENT=16",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libgcc/dp-bit.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -DUS_SOFTWARE_GOFAST -DFLOAT_BIT_ORDER_MISMATCH -DFINE_GRAINED_LIBRARIES -DL_addsub_df -DL_mul_df -DL_div_df -DL_si_to_df",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libgcc/fp-bit.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -DUS_SOFTWARE_GOFAST -DFLOAT_BIT_ORDER_MISMATCH -DFLOAT -DFINE_GRAINED_LIBRARIES -DL_addsub_sf -DL_mul_sf -DL_div_sf -DL_si_to_sf",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libgcc/libgcc2.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -DL__main",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libgcc/_divdi3.c",
+      "named/newlib/libgcc/_moddi3.c",
+      "named/newlib/libgcc/_udivdi3.c",
+      "named/newlib/libgcc/_umoddi3.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  }
+]

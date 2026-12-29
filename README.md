@@ -94,11 +94,13 @@ The map and the figures count the code that this project decompiles: 643,996 of 
 
 | What | Functions | Bytes | |
 |---|---|---|---|
-| Libraries that come with the tools: Sony's, the C library, GCC's | 622 | 139,888 | part of every PS2 game |
+| Libraries that come with the tools: Sony's, the C library, GCC's | 447 | 59,428 | part of every PS2 game |
 | RenderWare, with the libpng and zlib in it | 1697 | 451,488 | Criterion's library |
 | Without a name: the space between functions, and small pieces of the libraries |  | 7,208 |  |
 
 The programs for the vector units, 76,848 bytes, are here: 15 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLPS_200.37 vu` compares them with the original, and all are identical. The figures don't count them.
+
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: part of Sony's libraries, of the C library (newlib 1.8.2) and of GCC's own functions. Of its 175 functions 148 match (51,288 bytes), with everything they refer to; 27 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The figures don't count them. newlib and GCC's library are other people's work under their own licences: `named/newlib/COPYING.NEWLIB`, `named/newlib/COPYING.GCC` and the heads of the files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
@@ -144,7 +146,7 @@ instructions.
 - The constants have their recorded names, but the bytes can't show whether a name is the right one at each place (NOTES.md, "Open").
 - The game was never run for this project. What the comments say about screens, sounds and bugs comes from reading the code.
 - There is no link step: functions are compared one by one, and no complete executable is built.
-- RenderWare, Sony's libraries and the C library are not part of the functions counted here.
+- RenderWare, Sony's libraries and the C library are not part of the functions counted here; `named/` has what is written of them.
 
 </details>
 <details>
