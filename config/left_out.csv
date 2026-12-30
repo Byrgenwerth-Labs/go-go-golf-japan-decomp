@@ -1485,10 +1485,6 @@ address,size,name,file,what
 0x0020C5D8,52,scePadStateIntToStr,,"Sony, C library, GCC"
 0x0020C6E0,52,scePadReqIntToStr,,"Sony, C library, GCC"
 0x0020D350,88,std,,"Sony, C library, GCC"
-0x0020F580,148,memcmp,,RenderWare
-0x0020F614,176,memcpy,,RenderWare
-0x0020F6C4,260,memmove,,RenderWare
-0x0020F7C8,192,memset,,RenderWare
 0x002105CC,56,setjmp,,RenderWare
 0x00210604,68,longjmp,,RenderWare
 0x00210740,8,eofread,,"Sony, C library, GCC"
@@ -1498,13 +1494,6 @@ address,size,name,file,what
 0x00215800,132,_hi0bits,,"Sony, C library, GCC"
 0x00215888,192,_lo0bits,,"Sony, C library, GCC"
 0x00215DF0,104,__mcmp,,"Sony, C library, GCC"
-0x00217FC8,448,ceil,,"Sony, C library, GCC"
-0x00218290,472,floor,,"Sony, C library, GCC"
-0x00218560,680,atanf,,"Sony, C library, GCC"
-0x0021B2B0,1072,__ieee754_acosf,,"Sony, C library, GCC"
-0x0021B6E0,744,__ieee754_atan2f,,"Sony, C library, GCC"
-0x0021C778,588,__kernel_cos,,"Sony, C library, GCC"
-0x0021E8D8,508,rint,,"Sony, C library, GCC"
 0x0021EFB0,32,__main,,"Sony, C library, GCC"
 0x00222498,144,_type2id,,RenderWare
 0x00222528,508,_id2type,,RenderWare
