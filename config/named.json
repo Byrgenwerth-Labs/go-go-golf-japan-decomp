@@ -602,5 +602,93 @@
     "include": [
       "named/shared/sony/09/include"
     ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/png/tool/png/lpng105/png.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngget.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngmem.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngread.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngrio.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngset.c",
+      "named/shared/renderware/png/tool/png/zlib113/inflate.c",
+      "named/shared/renderware/png/tool/png/zlib113/infutil.c",
+      "named/shared/renderware/png/tool/png/zlib113/zutil.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2 -malign-loops=3 -DNO_ERRNO_H -DPNG_USER_MEM_SUPPORTED -DPNG_NO_STDIO -DPNG_PROGRESSIVE_READ_NOT_SUPPORTED -DPNG_NO_WRITE_tIME",
+    "include": [
+      "named/shared/renderware/png/include",
+      "named/shared/renderware/png/tool/png/lpng105",
+      "named/shared/renderware/png/tool/png/zlib113"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/01/src/bacolor.c",
+      "named/shared/renderware/01/src/baerr.c",
+      "named/shared/renderware/01/src/bafsys.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/01/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/02/src/baimmedi.c",
+      "named/shared/renderware/02/src/baimras.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/02/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/03/os/sky/osintf.c",
+      "named/shared/renderware/03/src/basync.c",
+      "named/shared/renderware/03/src/batkreg.c",
+      "named/shared/renderware/03/src/rwstring.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/03/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/05/world/basector.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/05/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/09/driver/sky2/baskytran.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/09/include"
+    ]
   }
 ]
