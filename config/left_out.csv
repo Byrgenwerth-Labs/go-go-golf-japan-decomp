@@ -1450,8 +1450,6 @@ address,size,name,file,what
 0x00204EF8,788,sceGsSyncPath,,"Sony, C library, GCC"
 0x00205210,320,sceGsSetDefStoreImage,,"Sony, C library, GCC"
 0x00205A28,136,sceGsSetHalfOffset,,"Sony, C library, GCC"
-0x002061D8,484,sceGsSetDefDrawEnv,,"Sony, C library, GCC"
-0x002063C0,260,sceGsSetDefClear,,"Sony, C library, GCC"
 0x002064C8,232,sceGsPutDrawEnv,,"Sony, C library, GCC"
 0x00206790,60,sceCdCallback,,"Sony, C library, GCC"
 0x002067D0,128,cd_callback,,RenderWare
@@ -1469,187 +1467,45 @@ address,size,name,file,what
 0x00207B08,324,scmd_prechk,,RenderWare
 0x00208878,44,sceCdStSeek,,"Sony, C library, GCC"
 0x00208A40,72,sceCdStStat,,"Sony, C library, GCC"
-0x00208BE8,52,memclr,,RenderWare
-0x00208C20,40,sceDmaGetChan,,"Sony, C library, GCC"
-0x00208C48,220,sceDmaReset,,"Sony, C library, GCC"
-0x00208D38,472,sceDmaPutEnv,,"Sony, C library, GCC"
-0x00208F10,56,sceDmaGetEnv,,"Sony, C library, GCC"
-0x00208F48,40,sceDmaPutStallAddr,,"Sony, C library, GCC"
 0x002094C0,12,sceDmaSendM,,"Sony, C library, GCC"
 0x00209668,36,sceDmaSyncN,,"Sony, C library, GCC"
 0x00209690,12,sceDmaLastSyncTime,,"Sony, C library, GCC"
 0x002096A0,28,sceDmaPause,,"Sony, C library, GCC"
 0x002096C0,28,sceDmaRestart,,"Sony, C library, GCC"
 0x002096E0,36,sceDmaCallback,,"Sony, C library, GCC"
-0x00209B50,20,sceDevVu0CheckBusy,,"Sony, C library, GCC"
-0x00209B68,20,sceDevVu0Reset,,"Sony, C library, GCC"
-0x00209B80,96,sceDevVu0Pause,,"Sony, C library, GCC"
-0x00209BE0,80,sceDevVu0Continue,,"Sony, C library, GCC"
-0x00209C30,48,sceDevVu0PutDBit,,"Sony, C library, GCC"
-0x00209C60,48,sceDevVu0PutTBit,,"Sony, C library, GCC"
-0x00209C90,16,sceDevVu0GetDBit,,"Sony, C library, GCC"
-0x00209CA0,16,sceDevVu0GetTBit,,"Sony, C library, GCC"
-0x00209CB0,64,sceDevVu0Sync,,"Sony, C library, GCC"
-0x00209CF0,16,sceDevVu0Exec,,"Sony, C library, GCC"
-0x00209D00,12,sceDevVu0GetTpc,,"Sony, C library, GCC"
-0x00209D10,224,sceDevVu0GetCnd,,"Sony, C library, GCC"
-0x00209DF0,364,sceDevVu0PutCnd,,"Sony, C library, GCC"
-0x00209F60,44,sceVuCheckBusy,,"Sony, C library, GCC"
-0x00209F90,64,sceVu0MemWriteQ,,"Sony, C library, GCC"
-0x00209FD0,68,sceVu0MemReadQ,,"Sony, C library, GCC"
-0x0020A018,20,sceDevVu1Reset,,"Sony, C library, GCC"
-0x0020A030,96,sceDevVu1Pause,,"Sony, C library, GCC"
-0x0020A090,80,sceDevVu1Continue,,"Sony, C library, GCC"
-0x0020A0E0,48,sceDevVu1PutDBit,,"Sony, C library, GCC"
-0x0020A110,48,sceDevVu1PutTBit,,"Sony, C library, GCC"
-0x0020A140,16,sceDevVu1GetDBit,,"Sony, C library, GCC"
-0x0020A150,16,sceDevVu1GetTBit,,"Sony, C library, GCC"
-0x0020A160,72,sceDevVu1Sync,,"Sony, C library, GCC"
-0x0020A1A8,16,sceDevVu1Exec,,"Sony, C library, GCC"
-0x0020A1B8,36,sceDevVu1GetTpc,,"Sony, C library, GCC"
-0x0020A1E0,396,sceDevVu1GetCnd,,"Sony, C library, GCC"
-0x0020A370,328,sceDevVu1PutCnd,,"Sony, C library, GCC"
-0x0020A770,36,sceDevVif0Reset,,"Sony, C library, GCC"
-0x0020A798,104,sceDevVif0Pause,,"Sony, C library, GCC"
-0x0020A800,60,sceDevVif0Continue,,"Sony, C library, GCC"
-0x0020A840,32,sceDevVif0PutErr,,"Sony, C library, GCC"
-0x0020A860,16,sceDevVif0GetErr,,"Sony, C library, GCC"
-0x0020A870,80,sceDevVif0Sync,,"Sony, C library, GCC"
-0x0020A8C0,384,sceDevVif0GetCnd,,"Sony, C library, GCC"
-0x0020AA40,92,sceDevVif0PutFifo,,"Sony, C library, GCC"
-0x0020AAA0,36,sceDevVif1Reset,,"Sony, C library, GCC"
-0x0020AAC8,104,sceDevVif1Pause,,"Sony, C library, GCC"
-0x0020AB30,60,sceDevVif1Continue,,"Sony, C library, GCC"
-0x0020AB70,32,sceDevVif1PutErr,,"Sony, C library, GCC"
-0x0020AB90,16,sceDevVif1GetErr,,"Sony, C library, GCC"
-0x0020ABA0,80,sceDevVif1Sync,,"Sony, C library, GCC"
-0x0020ABF0,472,sceDevVif1GetCnd,,"Sony, C library, GCC"
-0x0020ADC8,92,sceDevVif1PutFifo,,"Sony, C library, GCC"
-0x0020AE28,96,sceDevVif1GetFifo,,"Sony, C library, GCC"
-0x0020AE88,44,sceVu0ApplyMatrix,,"Sony, C library, GCC"
-0x0020AEB8,68,sceVu0MulMatrix,,"Sony, C library, GCC"
-0x0020AF00,28,sceVu0OuterProduct,,"Sony, C library, GCC"
-0x0020AF20,36,sceVu0InnerProduct,,"Sony, C library, GCC"
-0x0020AF80,68,sceVu0TransposeMatrix,,"Sony, C library, GCC"
-0x0020AFC8,108,sceVu0InversMatrix,,"Sony, C library, GCC"
-0x0020B038,32,sceVu0DivVector,,"Sony, C library, GCC"
-0x0020B058,32,sceVu0DivVectorXYZ,,"Sony, C library, GCC"
-0x0020B078,40,sceVu0InterVector,,"Sony, C library, GCC"
-0x0020B0A0,20,sceVu0AddVector,,"Sony, C library, GCC"
-0x0020B0B8,20,sceVu0SubVector,,"Sony, C library, GCC"
-0x0020B0D0,20,sceVu0MulVector,,"Sony, C library, GCC"
-0x0020B0E8,24,sceVu0ScaleVector,,"Sony, C library, GCC"
-0x0020B100,44,sceVu0TransMatrix,,"Sony, C library, GCC"
-0x0020B130,12,sceVu0CopyVector,,"Sony, C library, GCC"
-0x0020B140,36,sceVu0CopyMatrix,,"Sony, C library, GCC"
-0x0020B168,16,sceVu0FTOI4Vector,,"Sony, C library, GCC"
-0x0020B178,16,sceVu0FTOI0Vector,,"Sony, C library, GCC"
-0x0020B188,16,sceVu0ITOF4Vector,,"Sony, C library, GCC"
-0x0020B198,16,sceVu0ITOF0Vector,,"Sony, C library, GCC"
-0x0020B1A8,40,sceVu0UnitMatrix,,"Sony, C library, GCC"
 0x0020B428,80,sceVu0RotMatrix,,"Sony, C library, GCC"
-0x0020B478,36,sceVu0ClampVector,,"Sony, C library, GCC"
 0x0020B4A0,176,sceVu0CameraMatrix,,"Sony, C library, GCC"
 0x0020B608,104,sceVu0LightColorMatrix,,"Sony, C library, GCC"
 0x0020B670,260,sceVu0ViewScreenMatrix,,"Sony, C library, GCC"
 0x0020B778,400,sceVu0DropShadowMatrix,,"Sony, C library, GCC"
-0x0020B908,88,sceVu0RotTransPersN,,"Sony, C library, GCC"
-0x0020B960,68,sceVu0RotTransPers,,"Sony, C library, GCC"
 0x0020B9A8,28,sceVu0CopyVectorXYZ,,"Sony, C library, GCC"
-0x0020B9C8,44,sceVu0InterVectorXYZ,,"Sony, C library, GCC"
-0x0020B9F8,24,sceVu0ScaleVectorXYZ,,"Sony, C library, GCC"
-0x0020BA10,72,sceVu0ClipScreen,,"Sony, C library, GCC"
-0x0020BA58,96,sceVu0ClipScreen3,,"Sony, C library, GCC"
-0x0020BAB8,140,sceVu0ClipAll,,"Sony, C library, GCC"
-0x0020BB48,92,sceVpu0Reset,,"Sony, C library, GCC"
 0x0020BC70,112,sceSdTransToIOP,,"Sony, C library, GCC"
 0x0020BF70,100,_sdrCBThread,,RenderWare
 0x0020BFD8,200,_sdrCB,,RenderWare
 0x0020C5D8,52,scePadStateIntToStr,,"Sony, C library, GCC"
 0x0020C6E0,52,scePadReqIntToStr,,"Sony, C library, GCC"
-0x0020CEC8,40,atoi,,"Sony, C library, GCC"
-0x0020D108,16,feof,,"Sony, C library, GCC"
 0x0020D350,88,std,,"Sony, C library, GCC"
-0x0020F4A0,224,memchr,,RenderWare
 0x0020F580,148,memcmp,,RenderWare
 0x0020F614,176,memcpy,,RenderWare
 0x0020F6C4,260,memmove,,RenderWare
 0x0020F7C8,192,memset,,RenderWare
-0x00210390,16,srand,,"Sony, C library, GCC"
-0x002103A0,48,rand,,"Sony, C library, GCC"
 0x002105CC,56,setjmp,,RenderWare
 0x00210604,68,longjmp,,RenderWare
 0x00210740,8,eofread,,"Sony, C library, GCC"
 0x00210950,316,strcat,,RenderWare
-0x00210A8C,324,strcmp,,RenderWare
-0x00210BD0,276,strcpy,,RenderWare
-0x00210CE4,312,strlen,,RenderWare
-0x00210FD0,440,strncmp,,RenderWare
-0x00211188,444,strncpy,,RenderWare
 0x002153E0,12,_localeconv_r,,"Sony, C library, GCC"
 0x00215590,44,_Bfree,,"Sony, C library, GCC"
 0x00215800,132,_hi0bits,,"Sony, C library, GCC"
 0x00215888,192,_lo0bits,,"Sony, C library, GCC"
 0x00215DF0,104,__mcmp,,"Sony, C library, GCC"
-0x00216558,56,isnan,,"Sony, C library, GCC"
 0x00217FC8,448,ceil,,"Sony, C library, GCC"
-0x00218188,264,cos,,"Sony, C library, GCC"
 0x00218290,472,floor,,"Sony, C library, GCC"
-0x00218468,244,sin,,"Sony, C library, GCC"
 0x00218560,680,atanf,,"Sony, C library, GCC"
-0x00218808,232,cosf,,"Sony, C library, GCC"
-0x002188F0,28,fabsf,,"Sony, C library, GCC"
-0x00218910,228,floorf,,"Sony, C library, GCC"
-0x002189F8,240,sinf,,"Sony, C library, GCC"
-0x00218AE8,136,tanf,,"Sony, C library, GCC"
-0x00218B70,280,atan2,,"Sony, C library, GCC"
-0x002191D0,252,acosf,,"Sony, C library, GCC"
-0x002192D0,296,atan2f,,"Sony, C library, GCC"
-0x00219A20,820,__ieee754_atan2,,"Sony, C library, GCC"
 0x0021B2B0,1072,__ieee754_acosf,,"Sony, C library, GCC"
 0x0021B6E0,744,__ieee754_atan2f,,"Sony, C library, GCC"
 0x0021C778,588,__kernel_cos,,"Sony, C library, GCC"
-0x0021D440,468,__kernel_sin,,"Sony, C library, GCC"
-0x0021E448,1036,atan,,"Sony, C library, GCC"
-0x0021E858,52,fabs,,"Sony, C library, GCC"
-0x0021E890,32,finite,,"Sony, C library, GCC"
-0x0021E8B0,36,matherr,,"Sony, C library, GCC"
 0x0021E8D8,508,rint,,"Sony, C library, GCC"
-0x0021EAD8,436,scalbn,,"Sony, C library, GCC"
-0x0021EC90,36,finitef,,"Sony, C library, GCC"
-0x0021ECB8,36,isnanf,,"Sony, C library, GCC"
-0x0021ECE0,352,scalbnf,,"Sony, C library, GCC"
-0x0021EE40,68,copysign,,"Sony, C library, GCC"
-0x0021EE88,48,copysignf,,"Sony, C library, GCC"
 0x0021EFB0,32,__main,,"Sony, C library, GCC"
-0x0021F6A0,92,__fixdfdi,,"Sony, C library, GCC"
-0x0021F700,236,__fixunsdfdi,,"Sony, C library, GCC"
-0x0021F7F0,244,__fixunssfdi,,"Sony, C library, GCC"
-0x0021F8E8,152,__floatdidf,,"Sony, C library, GCC"
-0x0021F980,224,__floatdisf,,"Sony, C library, GCC"
-0x00220090,96,__muldi3,,"Sony, C library, GCC"
-0x00220BC8,300,__pack_d,,"Sony, C library, GCC"
-0x00220CF8,156,__unpack_d,,"Sony, C library, GCC"
-0x00220FD0,88,dpadd,,"Sony, C library, GCC"
-0x00221028,100,dpsub,,"Sony, C library, GCC"
-0x002214A8,276,__fpcmp_parts_d,,"Sony, C library, GCC"
-0x002215C0,76,dpcmp,,"Sony, C library, GCC"
-0x002216C8,148,dptoli,,"Sony, C library, GCC"
-0x00221760,160,dptoul,,"Sony, C library, GCC"
-0x00221800,56,__negdf2,,"Sony, C library, GCC"
-0x00221838,44,__make_dp,,"Sony, C library, GCC"
-0x00221868,84,dptofp,,"Sony, C library, GCC"
-0x002218C0,268,__pack_f,,"Sony, C library, GCC"
-0x002219D0,144,__unpack_f,,"Sony, C library, GCC"
-0x00221C98,88,fpadd,,"Sony, C library, GCC"
-0x00221CF0,100,fpsub,,"Sony, C library, GCC"
-0x002220A8,276,__fpcmp_parts_f,,"Sony, C library, GCC"
-0x002221C0,76,fpcmp,,"Sony, C library, GCC"
-0x002222C8,140,fptosi,,"Sony, C library, GCC"
-0x00222358,152,fptoui,,"Sony, C library, GCC"
-0x002223F0,56,__negsf2,,"Sony, C library, GCC"
-0x00222428,44,__make_fp,,"Sony, C library, GCC"
-0x00222458,64,fptodp,,"Sony, C library, GCC"
 0x00222498,144,_type2id,,RenderWare
 0x00222528,508,_id2type,,RenderWare
 0x002229F8,32,sceMpegDemuxPss,,"Sony, C library, GCC"
@@ -1703,8 +1559,6 @@ address,size,name,file,what
 0x00224728,12,_unknown_extension,,RenderWare
 0x00224738,12,_pictureSpatialScalableExtension,,RenderWare
 0x00224748,12,_pictureTemporalScalableExtension,,RenderWare
-0x00224758,12,_defStopDMA,,RenderWare
-0x00224768,12,_defRestartDMA,,RenderWare
 0x00224780,788,_motionComp0,,RenderWare
 0x00224A98,1640,_getAllRefs,,RenderWare
 0x00225100,1072,_getRef0,,RenderWare
@@ -1772,186 +1626,21 @@ address,size,name,file,what
 0x00229018,160,_ch3dmaCSC,,RenderWare
 0x002290B8,404,_doCSC2,,RenderWare
 0x00229250,328,_csc_storeRefImage,,RenderWare
-0x00229398,52,_sysbitInit,,RenderWare
-0x002293D0,28,_sysbitNext,,RenderWare
-0x002293F0,136,_sysbitFlush,,RenderWare
-0x00229478,76,_sysbitGet,,RenderWare
-0x002294C8,68,_sysbitMarker,,RenderWare
-0x00229510,84,_sysbitJump,,RenderWare
-0x00229568,44,_sysbitPtr,,RenderWare
 0x002296F0,32,_lmcGetClientPtr,,RenderWare
 0x00229920,144,mceIntrReadFixAlign,,RenderWare
 0x00229C90,72,mceGetInfoApdx,,RenderWare
 0x00229EE0,136,mceStorePwd,,RenderWare
 0x0022A778,104,sceIpuSync,,"Sony, C library, GCC"
-0x0022A9F0,12,__errno,,"Sony, C library, GCC"
-0x0022AA00,16,RFU000_FullReset,,RenderWare
-0x0022AA10,16,ResetEE,,RenderWare
-0x0022AA20,16,SetGsCrt,,RenderWare
-0x0022AA30,16,RFU003,,RenderWare
-0x0022AA40,16,Exit,,RenderWare
-0x0022AA50,16,RFU005,,RenderWare
-0x0022AA60,16,LoadExecPS2,,RenderWare
-0x0022AA70,16,ExecPS2,,RenderWare
-0x0022AA80,16,RFU008,,RenderWare
-0x0022AA90,16,RFU009,,RenderWare
-0x0022AAA0,16,AddSbusIntcHandler,,RenderWare
-0x0022AAB0,16,RemoveSbusIntcHandler,,RenderWare
-0x0022AAC0,16,Interrupt2Iop,,RenderWare
-0x0022AAD0,16,SetVTLBRefillHandler,,RenderWare
-0x0022AAE0,16,SetVCommonHandler,,RenderWare
-0x0022AAF0,16,SetVInterruptHandler,,RenderWare
-0x0022AB00,16,AddIntcHandler,,RenderWare
-0x0022AB10,16,RemoveIntcHandler,,RenderWare
-0x0022AB20,16,AddDmacHandler,,RenderWare
-0x0022AB30,16,RemoveDmacHandler,,RenderWare
-0x0022AB40,16,_EnableIntc,,RenderWare
-0x0022AB50,16,_DisableIntc,,RenderWare
-0x0022AB60,16,_EnableDmac,,RenderWare
-0x0022AB70,16,_DisableDmac,,RenderWare
-0x0022AB80,16,_SetAlarm,,RenderWare
-0x0022AB90,16,_ReleaseAlarm,,RenderWare
-0x0022ABA0,16,_iEnableIntc,,RenderWare
-0x0022ABB0,16,_iDisableIntc,,RenderWare
-0x0022ABC0,16,_iEnableDmac,,RenderWare
-0x0022ABD0,16,_iDisableDmac,,RenderWare
-0x0022ABE0,16,_iSetAlarm,,RenderWare
-0x0022ABF0,16,_iReleaseAlarm,,RenderWare
-0x0022AC00,16,CreateThread,,RenderWare
-0x0022AC10,16,DeleteThread,,RenderWare
-0x0022AC20,16,StartThread,,RenderWare
-0x0022AC30,16,ExitThread,,RenderWare
-0x0022AC40,16,ExitDeleteThread,,RenderWare
-0x0022AC50,16,TerminateThread,,RenderWare
-0x0022AC60,16,iTerminateThread,,RenderWare
-0x0022AC70,16,DisableDispatchThread,,RenderWare
-0x0022AC80,16,EnableDispatchThread,,RenderWare
-0x0022AC90,16,ChangeThreadPriority,,RenderWare
-0x0022ACA0,16,iChangeThreadPriority,,RenderWare
-0x0022ACB0,16,RotateThreadReadyQueue,,RenderWare
 0x0022ACC0,16,iRotateThreadReadyQueue,,RenderWare
-0x0022ACD0,16,ReleaseWaitThread,,RenderWare
-0x0022ACE0,16,iReleaseWaitThread,,RenderWare
-0x0022ACF0,16,GetThreadId,,RenderWare
-0x0022AD00,16,ReferThreadStatus,,RenderWare
-0x0022AD10,16,iReferThreadStatus,,RenderWare
-0x0022AD20,16,SleepThread,,RenderWare
-0x0022AD30,16,WakeupThread,,RenderWare
-0x0022AD40,16,_iWakeupThread,,RenderWare
-0x0022AD50,16,CancelWakeupThread,,RenderWare
-0x0022AD60,16,iCancelWakeupThread,,RenderWare
-0x0022AD70,16,SuspendThread,,RenderWare
 0x0022AD80,16,iSuspendThread,,RenderWare
-0x0022AD90,16,ResumeThread,,RenderWare
-0x0022ADA0,16,iResumeThread,,RenderWare
-0x0022ADB0,16,JoinThread,,RenderWare
-0x0022ADC0,16,RFU060,,RenderWare
-0x0022ADD0,16,RFU061,,RenderWare
-0x0022ADE0,16,EndOfHeap,,RenderWare
-0x0022ADF0,16,RFU063,,RenderWare
-0x0022AE00,16,CreateSema,,RenderWare
-0x0022AE10,16,DeleteSema,,RenderWare
-0x0022AE20,16,SignalSema,,RenderWare
-0x0022AE30,16,iSignalSema,,RenderWare
-0x0022AE40,16,WaitSema,,RenderWare
-0x0022AE50,16,PollSema,,RenderWare
-0x0022AE60,16,iPollSema,,RenderWare
-0x0022AE70,16,ReferSemaStatus,,RenderWare
-0x0022AE80,16,iReferSemaStatus,,RenderWare
-0x0022AE90,16,RFU073,,RenderWare
-0x0022AEA0,16,SetOsdConfigParam,,RenderWare
-0x0022AEB0,16,GetOsdConfigParam,,RenderWare
-0x0022AEC0,16,GetGsHParam,,RenderWare
-0x0022AED0,16,GetGsVParam,,RenderWare
-0x0022AEE0,16,SetGsHParam,,RenderWare
-0x0022AEF0,16,SetGsVParam,,RenderWare
-0x0022AF00,16,RFU080_CreateEventFlag,,RenderWare
-0x0022AF10,16,RFU081_DeleteEventFlag,,RenderWare
-0x0022AF20,16,RFU082_SetEventFlag,,RenderWare
-0x0022AF30,16,RFU083_iSetEventFlag,,RenderWare
-0x0022AF40,16,RFU084_ClearEventFlag,,RenderWare
-0x0022AF50,16,RFU085_iClearEventFlag,,RenderWare
-0x0022AF60,16,RFU086_WaitEvnetFlag,,RenderWare
-0x0022AF70,16,RFU087_PollEvnetFlag,,RenderWare
-0x0022AF80,16,RFU088_iPollEvnetFlag,,RenderWare
-0x0022AF90,16,RFU089_ReferEventFlagStatus,,RenderWare
-0x0022AFA0,16,RFU090_iReferEventFlagStatus,,RenderWare
-0x0022AFB0,16,RFU091,,RenderWare
-0x0022AFC0,16,EnableIntcHandler,,RenderWare
-0x0022AFD0,16,iEnableIntcHandler,,RenderWare
-0x0022AFE0,16,DisableIntcHandler,,RenderWare
-0x0022AFF0,16,iDisableIntcHandler,,RenderWare
-0x0022B000,16,EnableDmacHandler,,RenderWare
-0x0022B010,16,iEnableDmacHandler,,RenderWare
-0x0022B020,16,DisableDmacHandler,,RenderWare
-0x0022B030,16,iDisableDmacHandler,,RenderWare
-0x0022B040,16,KSeg0,,RenderWare
-0x0022B050,16,EnableCache,,RenderWare
-0x0022B060,16,DisableCache,,RenderWare
-0x0022B070,16,GetCop0,,RenderWare
-0x0022B080,16,FlushCache,,RenderWare
-0x0022B090,16,CpuConfig,,RenderWare
-0x0022B0A0,16,iGetCop0,,RenderWare
-0x0022B0B0,16,iFlushCache,,RenderWare
-0x0022B0C0,16,iCpuConfig,,RenderWare
-0x0022B0D0,16,sceSifStopDma,,"Sony, C library, GCC"
-0x0022B0E0,16,SetCPUTimerHandler,,RenderWare
-0x0022B0F0,16,SetCPUTimer,,RenderWare
 0x0022B100,16,ForceRead,,RenderWare
 0x0022B110,16,ForceWrite,,RenderWare
-0x0022B120,16,GsGetIMR,,"Sony, C library, GCC"
-0x0022B130,16,iGsGetIMR,,"Sony, C library, GCC"
-0x0022B140,16,GsPutIMR,,"Sony, C library, GCC"
-0x0022B150,16,iGsPutIMR,,"Sony, C library, GCC"
-0x0022B160,16,SetPgifHandler,,"Sony, C library, GCC"
-0x0022B170,16,SetVSyncFlag,,"Sony, C library, GCC"
-0x0022B180,16,RFU116,,"Sony, C library, GCC"
-0x0022B190,16,print,,"Sony, C library, GCC"
-0x0022B1A0,16,sceSifDmaStat,,"Sony, C library, GCC"
-0x0022B1B0,16,isceSifDmaStat,,"Sony, C library, GCC"
-0x0022B1C0,16,sceSifSetDma,,"Sony, C library, GCC"
-0x0022B1D0,16,isceSifSetDma,,"Sony, C library, GCC"
-0x0022B1E0,16,sceSifSetDChain,,"Sony, C library, GCC"
-0x0022B1F0,16,isceSifSetDChain,,"Sony, C library, GCC"
-0x0022B200,16,sceSifSetReg,,"Sony, C library, GCC"
-0x0022B210,16,sceSifGetReg,,"Sony, C library, GCC"
-0x0022B220,16,ExecOSD,,"Sony, C library, GCC"
-0x0022B230,16,Deci2Call,,"Sony, C library, GCC"
-0x0022B240,16,PSMode,,"Sony, C library, GCC"
-0x0022B250,16,MachineType,,"Sony, C library, GCC"
-0x0022B260,16,GetMemorySize,,"Sony, C library, GCC"
-0x0022B300,124,write,,"Sony, C library, GCC"
-0x0022B380,116,read,,"Sony, C library, GCC"
-0x0022B3F8,40,open,,"Sony, C library, GCC"
-0x0022B420,8,close,,"Sony, C library, GCC"
-0x0022B428,8,ioctl,,"Sony, C library, GCC"
-0x0022B430,8,lseek,,"Sony, C library, GCC"
-0x0022B4E0,8,isatty,,"Sony, C library, GCC"
-0x0022B4E8,20,fstat,,"Sony, C library, GCC"
-0x0022B500,8,getpid,,"Sony, C library, GCC"
-0x0022B508,40,kill,,"Sony, C library, GCC"
-0x0022B530,40,stat,,"Sony, C library, GCC"
-0x0022B558,40,unlink,,"Sony, C library, GCC"
 0x0022B580,84,putnum,,"Sony, C library, GCC"
 0x0022B5D8,20,get_mem_info,,"Sony, C library, GCC"
-0x0022B5F0,164,_sceSDC,,"Sony, C library, GCC"
-0x0022B698,116,SyncDCache,,"Sony, C library, GCC"
-0x0022B710,20,iSyncDCache,,"Sony, C library, GCC"
-0x0022B728,164,_sceIDC,,"Sony, C library, GCC"
-0x0022B7D0,116,InvalidDCache,,"Sony, C library, GCC"
-0x0022B848,20,iInvalidDCache,,"Sony, C library, GCC"
-0x0022B860,100,DisableIntc,,"Sony, C library, GCC"
-0x0022B8C8,100,EnableIntc,,"Sony, C library, GCC"
-0x0022B930,100,DisableDmac,,"Sony, C library, GCC"
-0x0022B998,100,EnableDmac,,"Sony, C library, GCC"
-0x0022BA00,108,SetAlarm,,"Sony, C library, GCC"
-0x0022BA70,100,ReleaseAlarm,,"Sony, C library, GCC"
 0x0022BAD8,32,iEnableIntc,,"Sony, C library, GCC"
 0x0022BAF8,32,iDisableIntc,,"Sony, C library, GCC"
 0x0022BB18,32,iEnableDmac,,"Sony, C library, GCC"
 0x0022BB38,32,iDisableDmac,,"Sony, C library, GCC"
-0x0022BB58,32,iSetAlarm,,"Sony, C library, GCC"
-0x0022BB78,32,iReleaseAlarm,,"Sony, C library, GCC"
 0x0022BC38,36,QueueInit,,"Sony, C library, GCC"
 0x0022BC60,60,QueuePeekWriteDone,,"Sony, C library, GCC"
 0x0022BCA0,60,QueuePeekReadDone,,"Sony, C library, GCC"
@@ -1965,11 +1654,6 @@ address,size,name,file,what
 0x0022C560,1368,_printf,,"Sony, C library, GCC"
 0x0022CAB8,72,kprintf,,"Sony, C library, GCC"
 0x0022CB00,112,scePrintf,,"Sony, C library, GCC"
-0x0022CB70,28,_set_sreg,,"Sony, C library, GCC"
-0x0022CB90,12,_change_addr,,"Sony, C library, GCC"
-0x0022CBA0,24,sceSifGetSreg,,"Sony, C library, GCC"
-0x0022CBB8,28,sceSifSetSreg,,"Sony, C library, GCC"
-0x0022CBD8,12,sceSifGetDataTable,,"Sony, C library, GCC"
 0x0022CE88,24,sceSifSetCmdBuffer,,"Sony, C library, GCC"
 0x0022CEA0,24,sceSifSetSysCmdBuffer,,"Sony, C library, GCC"
 0x0022CEB8,44,sceSifAddCmdHandler,,"Sony, C library, GCC"
@@ -1997,19 +1681,9 @@ address,size,name,file,what
 0x0022E168,36,get_iob,,"Sony, C library, GCC"
 0x0022E190,232,sceFsInit,,"Sony, C library, GCC"
 0x0022E9E0,112,sceSifAllocIopHeap,,"Sony, C library, GCC"
-0x0022EA50,120,sceSifFreeIopHeap,,"Sony, C library, GCC"
 0x0022EE48,28,sceSifLoadModule,,"Sony, C library, GCC"
 0x0022EF58,28,sceSifLoadElfPart,,"Sony, C library, GCC"
 0x0022EF78,40,sceSifLoadElf,,"Sony, C library, GCC"
 0x0022EFA0,236,sceSifGetIopAddr,,"Sony, C library, GCC"
 0x0022F2A0,40,sceSifIsAliveIop,,"Sony, C library, GCC"
 0x0022F2C8,72,sceSifSyncIop,,"Sony, C library, GCC"
-0x0022F438,36,sceDeci2Close,,"Sony, C library, GCC"
-0x0022F460,48,sceDeci2ReqSend,,"Sony, C library, GCC"
-0x0022F490,36,sceDeci2Poll,,"Sony, C library, GCC"
-0x0022F4B8,52,sceDeci2ExRecv,,"Sony, C library, GCC"
-0x0022F4F0,52,sceDeci2ExSend,,"Sony, C library, GCC"
-0x0022F528,48,sceDeci2ExReqSend,,"Sony, C library, GCC"
-0x0022F558,36,sceDeci2ExLock,,"Sony, C library, GCC"
-0x0022F580,36,sceDeci2ExUnLock,,"Sony, C library, GCC"
-0x0022F5A8,36,kputs,,"Sony, C library, GCC"
